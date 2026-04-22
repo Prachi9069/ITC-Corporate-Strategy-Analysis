@@ -81,12 +81,7 @@ same revenue base.
 
 - `ITC_BCG_Strategy_Prachi.pptx"` — Full 6-slide presentation
 - `ITC_Corporate_Strategy_Project_.pdf"` — Detailed research notes
-- `data/ITC_Segment_Revenue_FY25.csv` — Raw segment data
-- `visuals/` — BCG Matrix and benchmarking screenshots
 
 ---
-
-*Project completed as part of preparation for BCG Knowledge 
-Team Intern application — April 2026*
 
 *Author: Prachi Gupta | prachigupta10112@gmail.com*
